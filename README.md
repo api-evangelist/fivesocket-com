@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FiveSocket is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://fivesocket.com/mt5-rest-api
+FiveSocket provides secure REST access to live MetaTrader 5 account data, enabling developers to read balances, positions, candles, trade history, and execute trading controls via hosted MCP services. The platform offers tiered pricing, free trial usage, and integrates with major prop‑firm challenges, delivering a cloud‑based MT5 terminal without requiring Windows or VPS.
+
+**Areas:** FinTech · Trading · MetaTrader · API · Cloud
+
+## FiveSocket on APIs.io
+
+Everything profiled for FiveSocket is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fivesocket-com/](https://apis.io/providers/fivesocket-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [FiveSocket Accounts API](https://apis.io/apis/fivesocket-com/fivesocket-com-accounts-api/) — The Accounts API from FiveSocket, for accounts.
+- [FiveSocket Market API](https://apis.io/apis/fivesocket-com/fivesocket-com-market-api/) — The Market API from FiveSocket, for market.
+- [FiveSocket Ready API](https://apis.io/apis/fivesocket-com/fivesocket-com-ready-api/) — The Ready API from FiveSocket, for ready.
+- [FiveSocket Server Verifications API](https://apis.io/apis/fivesocket-com/fivesocket-com-server-verifications-api/) — The Server Verifications API from FiveSocket, for server verifications.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FiveSocket Agentic Access](https://apis.io/agentic-access/fivesocket-com/fivesocket-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BacktestRun](https://apis.io/schemas/fivesocket-com/fivesocket-com-backtest-run/)
+- [ExecutionCommand](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-command/)
+- [ExecutionSymbolsObservation](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-symbols-observation/)
+- [PropStatus](https://apis.io/schemas/fivesocket-com/fivesocket-com-prop-status/)
+- [ServerVerificationStreamEvent](https://apis.io/schemas/fivesocket-com/fivesocket-com-server-verification-stream-event/)
+- [Snapshot](https://apis.io/schemas/fivesocket-com/fivesocket-com-snapshot/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fivesocket Com Context](https://apis.io/jsonld/fivesocket-com/fivesocket-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [FiveSocket API Rules](https://apis.io/rules/fivesocket-com/fivesocket-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [FiveSocket Authentication](https://apis.io/security/fivesocket-com/fivesocket-com-authentication/)
+- [FiveSocket Domain Security](https://apis.io/security/fivesocket-com/fivesocket-com-domain-security/)
+- [FiveSocket Vulnerability Disclosure](https://apis.io/security/fivesocket-com/fivesocket-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [FiveSocket Plans Pricing](https://apis.io/plans/fivesocket-com/fivesocket-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://fivesocket.com/)
+- [Documentation](https://docs.fivesocket.com/quickstart)
+- [API reference](https://docs.fivesocket.com/llms.txt)
+- [Pricing](https://fivesocket.com/pricing)
+- [Security](https://fivesocket.com/security)
+- [Terms of service](https://fivesocket.com/terms)
+- [Privacy policy](https://fivesocket.com/privacy)
+- [GitHub](https://github.com/fivesocket)
+
+## API Evangelist rating
+
+**Kin Score 57.1** — strong · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 59.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 34.3** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fivesocket-com/](https://apis.io/providers/fivesocket-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FiveSocket: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fivesocket-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
