@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FiveSocket provides secure REST access to live MetaTrader 5 account data, enabling developers to read balances, positions, candles, trade history, and execute trading controls via hosted MCP services. The platform offers tiered pricing, free trial usage, and integrates with major prop‑firm challenges, delivering a cloud‑based MT5 terminal without requiring Windows or VPS.
+FiveSocket delivers a hosted MetaTrader 5 (MT5) API that lets developers securely read live account data such as balances, positions, candles, and trade history over REST, as well as place orders through a separate trading permission. The service includes a managed MCP server for MT5, optional read‑only MCP access, and OAuth‑based sign‑in with user‑approved scopes. New users receive a free trial of seven days or up to 100 API calls without a credit card, after which paid plans start at $9.99 per month for a single account and scale up to twenty accounts. The platform also provides built‑in prop‑firm order guards and backtesting tools, eliminating the need for a Windows machine or VPS.
 
-**Areas:** FinTech · Trading · MetaTrader · API · Cloud
+**Areas:** Fintech · Trading · Meta Trader · Cloud · Forex · API · MetaTrader
 
 ## FiveSocket on APIs.io
 
@@ -89,13 +89,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [FiveSocket Agentic Access](https://apis.io/agentic-access/fivesocket-com/fivesocket-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [ApiError](https://apis.io/schemas/fivesocket-com/fivesocket-com-api-error/)
+- [ApiReadiness](https://apis.io/schemas/fivesocket-com/fivesocket-com-api-readiness/)
 - [BacktestRun](https://apis.io/schemas/fivesocket-com/fivesocket-com-backtest-run/)
 - [ExecutionCommand](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-command/)
 - [ExecutionSymbolsObservation](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-symbols-observation/)
+- [NewsWindows](https://apis.io/schemas/fivesocket-com/fivesocket-com-news-windows/)
 - [PropStatus](https://apis.io/schemas/fivesocket-com/fivesocket-com-prop-status/)
 - [ServerVerificationStreamEvent](https://apis.io/schemas/fivesocket-com/fivesocket-com-server-verification-stream-event/)
 - [Snapshot](https://apis.io/schemas/fivesocket-com/fivesocket-com-snapshot/)
@@ -141,24 +144,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.1** — strong · rubric 0.30.0 · scored 2026-12-20
+**Kin Score 56.2** — strong · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
+| Discoverability | 75.0 |
 | Contract quality | 62.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 56.4 |
+| Developer ergonomics | 55.1 |
 | Access clarity | 48.5 |
 
-**Agent readiness 59.5** — agent-native
+**Agent readiness 59.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
@@ -166,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -182,8 +185,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | hosted |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 34.3** — Securities & Market Data
+**Regulatory alignment 32.5** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fivesocket-com/](https://apis.io/providers/fivesocket-com/).
 
