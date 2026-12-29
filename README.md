@@ -83,25 +83,33 @@ Everything profiled for FiveSocket is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [fivesocket-com-mcp.yml](https://apis.io/servers/fivesocket-com/fivesocket-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [FiveSocket Agentic Access](https://apis.io/agentic-access/fivesocket-com/fivesocket-com-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [ApiError](https://apis.io/schemas/fivesocket-com/fivesocket-com-api-error/)
 - [ApiReadiness](https://apis.io/schemas/fivesocket-com/fivesocket-com-api-readiness/)
 - [BacktestRun](https://apis.io/schemas/fivesocket-com/fivesocket-com-backtest-run/)
+- [ExecutionAudit](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-audit/)
 - [ExecutionCommand](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-command/)
 - [ExecutionSymbolsObservation](https://apis.io/schemas/fivesocket-com/fivesocket-com-execution-symbols-observation/)
 - [NewsWindows](https://apis.io/schemas/fivesocket-com/fivesocket-com-news-windows/)
 - [PropStatus](https://apis.io/schemas/fivesocket-com/fivesocket-com-prop-status/)
 - [ServerVerificationStreamEvent](https://apis.io/schemas/fivesocket-com/fivesocket-com-server-verification-stream-event/)
 - [Snapshot](https://apis.io/schemas/fivesocket-com/fivesocket-com-snapshot/)
+- [SymbolsObservation](https://apis.io/schemas/fivesocket-com/fivesocket-com-symbols-observation/)
 
 #### JSON-LD (1)
 
@@ -144,23 +152,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.2** — strong · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 49.1** — developing · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 62.1 |
-| Contract governance | 79.1 |
+| Discoverability | 66.7 |
+| Contract quality | 65.5 |
+| Contract governance | 22.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 55.1 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 50.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 59.8** — agent-native
+**Agent readiness 54.7** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -194,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 32.5** — Securities & Market Data
+**Regulatory alignment 33.5** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fivesocket-com/](https://apis.io/providers/fivesocket-com/).
 
