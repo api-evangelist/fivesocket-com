@@ -152,18 +152,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.1** — developing · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 49.9** — developing · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.7 |
-| Contract quality | 65.5 |
+| Discoverability | 75.0 |
+| Contract quality | 66.0 |
 | Contract governance | 22.0 |
 | Operational transparency | 14.3 |
 | Developer ergonomics | 50.6 |
 | Access clarity | 51.1 |
 
-**Agent readiness 54.7** — agent-native
+**Agent readiness 56.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -186,7 +186,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
@@ -202,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 33.5** — Securities & Market Data
+**Regulatory alignment 32.5** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fivesocket-com/](https://apis.io/providers/fivesocket-com/).
 
